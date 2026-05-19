@@ -1,0 +1,7 @@
+1. tambahkan tombol ke transaksi, dll di navbar v
+2. buat landingpage v
+3. di halaman transaksi, ganti tombol jd tambah dan kurang v
+4. pilih kategori filament product schema form v
+5. filament waktu pencet dashboard ke halaman /dashboard v
+6. urutan di history ganti jangan sesuai id tapi urutan angka v
+7. tambah tombol print di detail transaksi V

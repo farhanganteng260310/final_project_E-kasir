@@ -1,0 +1,27 @@
+<?php
+
+namespace App\Models;
+
+use App\Models\Category;
+use App\Models\TransactionDetail;
+use Illuminate\Database\Eloquent\Model;
+
+class Product extends Model
+{
+    protected $fillable = [
+        'category_id',
+        'nama_produk',
+        'harga',
+        'stok',
+    ];
+
+    public function category()
+    {
+        return $this->belongsTo(Category::class);
+    }
+
+    public function transactionDetails()
+    {
+        return $this->hasMany(TransactionDetail::class);
+    }
+}
